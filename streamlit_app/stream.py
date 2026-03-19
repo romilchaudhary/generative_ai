@@ -7,6 +7,7 @@ import pandas as pd
 st.set_page_config(page_title="Two-column Streamlit App", layout="wide")
 
 # Sidebar controls
+# added sidebar title and expander with setup instructions
 st.sidebar.title("Controls")
 dataset = st.sidebar.selectbox("Choose a dataset", ["Sine/Cosine", "Random"])
 series = st.sidebar.multiselect("Select series to show (dropdown)", ["A", "B", "C"], default=["A", "B"])
